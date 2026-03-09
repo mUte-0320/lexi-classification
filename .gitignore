@@ -1,0 +1,34 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Test / debug outputs
+debug_*.py
+debug_*.txt
+ocr_raw.txt
+trace.txt
+verify.py
+verify_out.txt
+verify_result.json
+test_output*.txt
+create_dummy.py
+
+# Installers / binaries
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
